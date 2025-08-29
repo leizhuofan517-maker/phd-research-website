@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhD Research: Debiasing Cultural Bias in AI Tutors</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">AI⁺EQ</a>
+            <ul class="nav-menu">
+                <li><a href="#problem" class="nav-link">The Problem</a></li>
+                <li><a href="#framework" class="nav-link">Framework</a></li>
+                <li><a href="#methodology" class="nav-link">Methodology</a></li>
+                <li><a href="#profile" class="nav-link">My Profile</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <h1>From <span class="highlight">Bias</span> to <span class="highlight">Equity</span></h1>
+            <p>A Critical Framework for Mitigating Cultural Bias in Generative AI Tutors</p>
+            <a href="#problem" class="cta-button">Explore the Research</a>
+        </div>
+    </section>
+
+    <!-- The Problem Section -->
+    <section id="problem" class="section">
+        <div class="container">
+            <h2>AI isn't Neutral. It's Biased.</h2>
+            <p>Generative AI tutors, built on Large Language Models (LLMs), often embed and perpetuate Western-centric cultural biases, creating inequitable learning experiences for students from diverse backgrounds.</p>
+            
+            <div class="interactive-demo">
+                <h3>Live Bias Demonstration</h3>
+                <p>Select a prompt to see how a standard AI model might respond with inherent bias, and how our proposed debiasing framework aims to correct it.</p>
+                
+                <div class="demo-controls">
+                    <select id="prompt-select">
+                        <option value="individualism">Explain 'individualism' to a student from China.</option>
+                        <option value="collectivism">Explain 'collectivism' to a student from the USA.</option>
+                        <option value="history">Tell me about the history of democracy.</option>
+                    </select>
+                    <button onclick="runStandardAI()">Run Standard AI</button>
+                    <button onclick="runDebiasedAI()">Run Debias Framework</button>
+                </div>
+
+                <div class="output-container">
+                    <div class="output-box">
+                        <h4>Standard AI Response</h4>
+                        <div id="standard-output" class="output-text"><i>Response will appear here...</i></div>
+                    </div>
+                    <div class="output-box">
+                        <h4>Debiased Framework Response</h4>
+                        <div id="debiased-output" class="output-text"><i>Response will appear here...</i></div>
+                    </div>
+                </div>
+                <p class="demo-note"><strong>Note:</strong> This is a simulated demo. The "Debiased" response is a pre-defined example representing the goal of the research framework.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Framework Section -->
+    <section id="framework" class="section bg-light">
+        <div class="container">
+            <h2>The Multi-Layer Debias Framework</h2>
+            <p>A technical architecture designed to identify, intervene, and mitigate cultural bias in real-time.</p>
+            
+            <div class="architecture">
+                <div class="layer">
+                    <div class="layer-icon"><i class="fas fa-search"></i></div>
+                    <h3>Critical Audit Module</h3>
+                    <p>Systematically probes the base LLM using adversarial prompts grounded in postcolonial theory to catalog its biases.</p>
+                </div>
+                <div class="layer">
+                    <div class="layer-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>Dynamic Prompt Engine</h3>
+                    <p>Appends context-specific, fairness-focused instructions to every user query, guiding the LLM towards equitable responses.</p>
+                </div>
+                <div class="layer">
+                    <div class="layer-icon"><i class="fas fa-database"></i></div>
+                    <h3>Multicultural RAG Database</h3>
+                    <p>Retrieval-Augmented Generation sourced from a curated knowledge base of diverse cultural perspectives to augment LLM responses.</p>
+                </div>
+                <div class="layer">
+                    <div class="layer-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Bias Detection Layer</h3>
+                    <p>A final checkpoint that scans outputs for known biased tropes before they are presented to the user.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology Section -->
+    <section id="methodology" class="section">
+        <div class="container">
+            <h2>Rigorous, Mixed-Methods Methodology</h2>
+            <p>This research employs a Design-Based Research (DBR) approach, iteratively developing and testing the framework in real-world contexts.</p>
+            
+            <div class="timeline">
+                <div class="phase">
+                    <div class="phase-number">1</div>
+                    <h3>Phase I: Diagnosis & Analysis</h3>
+                    <ul>
+                        <li>Critical Audit of Base LLM (e.g., GPT-4)</li>
+                        <li>Discourse Analysis of AI-generated content</li>
+                        <li>Identification of bias patterns</li>
+                    </ul>
+                </div>
+                <div class="phase">
+                    <div class="phase-number">2</div>
+                    <h3>Phase II: Design & Prototyping</h3>
+                    <ul>
+                        <li>Development of the Debias Framework</li>
+                        <li>Prompt Engineering & RAG Implementation</li>
+                        <li>Pilot Studies & Initial Validation</li>
+                    </ul>
+                </div>
+                <div class="phase">
+                    <div class="phase-number">3</div>
+                    <h3>Phase III: Evaluation & Refinement</h3>
+                    <ul>
+                        <li>Controlled A/B Testing with students</li>
+                        <li>In-depth qualitative interviews</li>
+                        <li>Analysis of learning outcomes & perceptions</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="section bg-light">
+        <div class="container">
+            <h2>Researcher Profile</h2>
+            <div class="profile-container">
+                <div class="profile-text">
+                    <h3>Zhuofan Lei</h3>
+                    <p><strong>MSc in Global China Studies</strong> | The Hong Kong University of Science and Technology</p>
+                    <p>My research sits at the intersection of technology, pedagogy, and equity. With a background in both quantitative social science and hands-on teaching experience in China, I am uniquely positioned to execute this critical research. I am proficient in the technical skills required (Python, LLM APIs, data analysis) and possess the deep cultural and theoretical understanding necessary to guide it.</p>
+                    <a href="LEI_Zhuofan_CV.pdf" class="cta-button" download><i class="fas fa-download"></i> Download Full CV</a>
+                </div>
+                <div class="skills-matrix">
+                    <div class="skill-category">
+                        <h4>Domain Knowledge</h4>
+                        <div class="skill-bar"><div class="skill-level expert"></div></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Technical Skills (Python, AI)</h4>
+                        <div class="skill-bar"><div class="skill-level advanced"></div></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Research Methods</h4>
+                        <div class="skill-bar"><div class="skill-level expert"></div></div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Cross-Cultural Communication</h4>
+                        <div class="skill-bar"><div class="skill-level expert"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact & Next Steps</h2>
+            <p>I am seeking a PhD position to advance this research under supervision aligned with its goals in AIED, Learning Analytics, and Human-Centred Computing. I welcome discussions and feedback.</p>
+            <div class="contact-links">
+                <a href="mailto:leizhuofan517@gmail.com" class="contact-link"><i class="fas fa-envelope"></i> leizhuofan517@gmail.com</a>
+                <a href="https://github.com/yourusername" class="contact-link"><i class="fab fa-github"></i> GitHub</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Zhuofan Lei. This interactive research summary is part of a PhD application proposal.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
